@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Shopping Cart | LUMIÈRE Beauty</title>
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <!--[if IE]>
+        <link rel="stylesheet" href="css/ie.css" type="text/css" charset="utf-8">
+    <![endif]-->
+</head>
+<body>
+    <div id="page">
+
+        <div id="header">
+            <div id="logo">
+                <a href="index.html">
+                    <img src="images/logo-dark-transparent.png" alt="LUMIÈRE Beauty Logo">
+                </a>
+            </div>
+
+            <div id="navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="news.html">What's New</a></li>
+                    <li class="selected"><a href="cosmetics.html">Cosmetics</a></li>
+                    <li><a href="skincare.html">Skincare</a></li>
+                    <li><a href="fragrance.html">Fragrance</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blogs.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div id="contents">
+            <div id="main">
+
+                <form action="index.html" method="post" id="cart">
+                    <a href="checkout.html" class="checkout"></a>
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Description</th>
+                                <th>Unit Price</th>
+                                <th>Quantity</th>
+                                <th class="last-child">Total</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/maybelline.png" alt="Maybelline SuperStay Matte Ink Lipstick" height="82" width="90">
+                                    </div>
+                                    <span class="title">Maybelline SuperStay Matte Ink</span>
+                                    <p>Long-lasting liquid lipstick with rich, highly pigmented color.</p>
+                                </td>
+                                <td>$ 11.99</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 11.99</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/mayconcealer.png" alt="Maybelline Fit Me Concealer" height="82" width="90">
+                                    </div>
+                                    <span class="title">Maybelline Fit Me Concealer</span>
+                                    <p>Lightweight concealer that helps cover the appearance of imperfections.</p>
+                                </td>
+                                <td>$ 8.99</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 8.99</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/elfeyeshadow.png" alt="e.l.f. Bite-Size Eyeshadow Palette" height="82" width="90">
+                                    </div>
+                                    <span class="title">e.l.f. Bite-Size Eyeshadow</span>
+                                    <p>Four complementary eyeshadow shades in a compact palette.</p>
+                                </td>
+                                <td>$ 4.00</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 4.00</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/NYXEpicInkLiner.png" alt="NYX Epic Ink Liner" height="82" width="90">
+                                    </div>
+                                    <span class="title">NYX Epic Ink Liner</span>
+                                    <p>Waterproof liquid eyeliner designed for precise application.</p>
+                                </td>
+                                <td>$ 10.00</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 10.00</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/MaybellineFitMePowder.png" alt="Maybelline Fit Me Matte and Poreless Powder" height="82" width="90">
+                                    </div>
+                                    <span class="title">Maybelline Fit Me Powder</span>
+                                    <p>Pressed powder that helps create a smooth, matte-looking finish.</p>
+                                </td>
+                                <td>$ 9.99</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 9.99</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/LOrealtone.png" alt="L'Oréal True Match Concealer" height="82" width="90">
+                                    </div>
+                                    <span class="title">L'Oréal True Match Concealer</span>
+                                    <p>Blendable concealer designed to match your skin tone.</p>
+                                </td>
+                                <td>$ 12.99</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 12.99</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <div class="frame">
+                                        <img src="images/nyxeyeshadow.png" alt="NYX Ultimate Shadow Palette" height="82" width="90">
+                                    </div>
+                                    <span class="title">NYX Ultimate Shadow Palette</span>
+                                    <p>Versatile eyeshadow palette with a selection of wearable shades.</p>
+                                </td>
+                                <td>$ 18.00</td>
+                                <td>
+                                    <input type="text" value="1" class="quantity" onMouseUp="return false;" onFocus="javascript:this.select();">
+                                    <a href="cart.html" class="remove">Remove</a>
+                                </td>
+                                <td><span class="total">$ 18.00</span></td>
+                            </tr>
+
+                        </tbody>
+
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">Subtotal:</td>
+                                <td>$ 75.96</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+                    <input type="submit" value="" class="shopping">
+                    <input type="submit" value="" class="update">
+
+                </form>
+            </div>
+
+            <div id="sidebar">
+                <h1>Shopping Cart</h1>
+            </div>
+        </div>
+
+        <div id="footer">
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="news.html">What's New</a></li>
+                <li class="selected"><a href="cosmetics.html">Cosmetics</a></li>
+                <li><a href="skincare.html">Skincare</a></li>
+                <li><a href="fragrance.html">Fragrance</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blogs.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <p id="footnote">
+                © 2026 LUMIÈRE Beauty. All Rights Reserved.
+                <br>
+                Saruulsaikhan Delgersaikhan | Student ID: 26224513
+            </p>
+        </div>
+
+    </div>
+</body>
+</html>

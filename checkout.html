@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Checkout | LUMIÈRE Beauty</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css">
+	<!--[if IE]>
+		<link rel="stylesheet" href="css/ie.css" type="text/css" charset="utf-8">
+	<![endif]-->
+</head>
+<body>
+	<div id="page">
+		<div id="header">
+			<div id="logo">
+				<a href="index.html"><img src="images/logo-dark-transparent.png" alt="LUMIÈRE Beauty"></a>
+			</div>
+			<div id="navigation">
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="news.html">What's New</a></li>
+					<li><a href="cosmetics.html">Cosmetics</a></li>
+					<li><a href="skincare.html">Skincare</a></li>
+					<li><a href="fragrance.html">Fragrance</a></li>
+					<li><a href="about.html">About</a></li>
+					<li><a href="blogs.html">Beauty Journal</a></li>
+					<li><a href="contact.html">Contact</a></li>
+				</ul>
+			</div>
+		</div>
+
+		<div id="contents">
+			<div id="main">
+				<form action="index.html" method="post" id="checkout">
+
+					<div class="contentbox fillup">
+						<h2>Step 1 <span>Billing Information</span></h2>
+						<p>Please enter the information associated with your order.</p>
+						<ul>
+							<li>
+								<label>Name:</label>
+								<input type="text" name="billing-name" value="" class="txtfield" required>
+							</li>
+							<li>
+								<label>Address line 1:</label>
+								<input type="text" name="billing-address1" value="" class="txtfield" required>
+							</li>
+							<li>
+								<label>Address line 2:</label>
+								<input type="text" name="billing-address2" value="" class="txtfield">
+							</li>
+							<li>
+								<label>City:</label>
+								<input type="text" name="billing-city" value="" class="txtfield" required>
+							</li>
+							<li>
+								<label>State/Region:</label>
+								<div class="fakeselect">
+									<input type="text" name="billing-region">
+								</div>
+								<select name="billing-region-option">
+									<option value="">Select a region</option>
+									<option value="Tokyo">Tokyo</option>
+									<option value="Saitama">Saitama</option>
+									<option value="Chiba">Chiba</option>
+									<option value="Kanagawa">Kanagawa</option>
+									<option value="Other">Other</option>
+								</select>
+							</li>
+							<li>
+								<label>Postal code:</label>
+								<input type="text" name="billing-postal" value="" class="txtfield" required>
+							</li>
+							<li>
+								<label>Email:</label>
+								<input type="email" name="billing-email" value="" class="txtfield" required>
+							</li>
+							<li>
+								<label>Phone:</label>
+								<input type="tel" name="billing-phone" value="" class="txtfield">
+							</li>
+						</ul>
+						<p>Your information is used for order and delivery purposes.</p>
+					</div>
+
+					<div class="contentbox fillup">
+						<h2>Step 2 <span>Shipping Information</span></h2>
+						<ul>
+							<li>
+								<label></label>
+								<label for="billingAdd" class="checkbox">
+									<input type="checkbox" checked="checked" id="billingAdd">
+									Use my billing address
+								</label>
+							</li>
+							<li>
+								<label>Name:</label>
+								<input type="text" name="shipping-name" value="" class="txtfield">
+							</li>
+							<li>
+								<label>Address line 1:</label>
+								<input type="text" name="shipping-address1" value="" class="txtfield">
+							</li>
+							<li>
+								<label>Address line 2:</label>
+								<input type="text" name="shipping-address2" value="" class="txtfield">
+							</li>
+							<li>
+								<label>City:</label>
+								<input type="text" name="shipping-city" value="" class="txtfield">
+							</li>
+							<li>
+								<label>State/Region:</label>
+								<div class="fakeselect">
+									<input type="text" name="shipping-region">
+								</div>
+								<select name="shipping-region-option">
+									<option value="">Select a region</option>
+									<option value="Tokyo">Tokyo</option>
+									<option value="Saitama">Saitama</option>
+									<option value="Chiba">Chiba</option>
+									<option value="Kanagawa">Kanagawa</option>
+									<option value="Other">Other</option>
+								</select>
+							</li>
+							<li>
+								<label>Postal code:</label>
+								<input type="text" name="shipping-postal" value="" class="txtfield">
+							</li>
+							<li>
+								<label>Email:</label>
+								<input type="email" name="shipping-email" value="" class="txtfield">
+							</li>
+							<li>
+								<label>Phone:</label>
+								<input type="tel" name="shipping-phone" value="" class="txtfield">
+							</li>
+						</ul>
+					</div>
+
+					<div class="contentbox">
+						<h2>Step 3 <span>Shipping Options</span></h2>
+						<label for="shipping" class="checkbox">
+							<input type="radio" name="shipping-method" checked="checked" id="shipping">
+							Standard Shipping — $5.00
+						</label>
+						<label for="courier" class="checkbox">
+							<input type="radio" name="shipping-method" id="courier">
+							Express Shipping — $10.00
+						</label>
+						<br>
+						<p>Standard shipping usually takes 3–5 business days. Express shipping is a faster delivery option.</p>
+					</div>
+
+					<div class="contentbox" id="payment">
+						<h2>Step 4 <span>Payment Method</span></h2>
+						<ul>
+							<li>
+								<label>Payment:</label>
+								<select name="payment-method">
+									<option value="">Choose a payment method</option>
+									<option value="credit-card">Credit Card</option>
+									<option value="debit-card">Debit Card</option>
+									<option value="cash-on-delivery">Cash on Delivery</option>
+								</select>
+							</li>
+							<li>
+								<label>Card Type:</label>
+								<input type="text" name="card-type" value="" class="txtfield" placeholder="Visa or Mastercard">
+							</li>
+							<li>
+								<label>Card Number:</label>
+								<input type="text" name="card-number" value="" class="txtfield" placeholder="Demo only — do not enter real card details">
+							</li>
+							<li>
+								<label>Name on Card:</label>
+								<input type="text" name="card-name" value="" class="txtfield">
+							</li>
+							<li>
+								<label>Expiration Date:</label>
+								<input type="text" name="card-expiration" value="" class="txtfield" placeholder="MM/YY">
+							</li>
+						</ul>
+						<p>This is a demonstration checkout page for a school project. It does not process payments or collect real payment information.</p>
+					</div>
+
+					<div id="compute" class="contentbox">
+						<h2><span>Order Summary</span></h2>
+						<table>
+							<thead>
+								<tr>
+									<th>Item Description</th>
+									<th>QTY</th>
+									<th>Price Each</th>
+									<th class="last-child">Order Price</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>
+										<div class="frame2">
+											<img src="images/MaybellineFitMePowder.png" alt="Maybelline Fit Me Powder" height="41" width="45">
+										</div>
+										<span class="title">Maybelline Fit Me Matte + Poreless Powder</span>
+										<p>Pressed powder for a smooth, natural-looking finish.</p>
+									</td>
+									<td>1</td>
+									<td>$9.99</td>
+									<td><span class="total">$9.99</span></td>
+								</tr>
+								<tr>
+									<td>
+										<div class="frame2">
+											<img src="images/mayconcealer.png" alt="Maybelline Fit Me Concealer" height="41" width="45">
+										</div>
+										<span class="title">Maybelline Fit Me Concealer</span>
+										<p>Lightweight concealer for everyday makeup.</p>
+									</td>
+									<td>1</td>
+									<td>$8.99</td>
+									<td><span class="total">$8.99</span></td>
+								</tr>
+								<tr>
+									<td>
+										<div class="frame2">
+											<img src="images/elfeyeshadow.png" alt="e.l.f. Bite-Size Eyeshadow" height="41" width="45">
+										</div>
+										<span class="title">e.l.f. Bite-Size Eyeshadow</span>
+										<p>A compact eyeshadow palette for simple everyday looks.</p>
+									</td>
+									<td>1</td>
+									<td>$4.00</td>
+									<td><span class="total">$4.00</span></td>
+								</tr>
+							</tbody>
+						</table>
+						<ul>
+							<li>Subtotal: <span>$22.98</span></li>
+							<li>Sales Tax: <span>$2.30</span></li>
+							<li>Shipping: <span>$5.00</span></li>
+							<li>Order Total: <span>$30.28</span></li>
+						</ul>
+					</div>
+
+					<input type="submit" value="Place Demo Order" class="order">
+				</form>
+			</div>
+
+			<div id="sidebar">
+				<h1>Complete Your Order</h1>
+				<p> --------</p>
+				<p>Thank you for shopping with Vivienne Beauty. Review your information and order summary before continuing.</p>
+				<p>Discover beauty essentials chosen to make your everyday routine feel special.</p>
+				<a href="cosmetics.html">Continue Shopping</a>
+			</div>
+		</div>
+
+		<div id="footer">
+			<ul class="navigation">
+				<li><a href="index.html">Home</a></li>
+				<li><a href="news.html">What's New</a></li>
+				<li><a href="cosmetics.html">Cosmetics</a></li>
+				<li><a href="skincare.html">Skincare</a></li>
+				<li><a href="fragrance.html">Fragrance</a></li>
+				<li><a href="about.html">About</a></li>
+				<li><a href="blogs.html">Beauty Journal</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+			<p id="footnote">
+				© 2026 Vivenne Beauty. All Rights Reserved.
+				Saruulsaikhan Delgersaikhan | Student ID: 26224513
+			</p>
+		</div>
+	</div>
+</body>
+</html>
